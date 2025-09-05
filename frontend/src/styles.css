@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; padding: 20px; background:#f6f7fb; }
+.container { max-width:900px; margin:0 auto; }
+.panel { background:white; padding:16px; border-radius:8px; margin-bottom:20px; box-shadow: 0 1px 4px rgba(0,0,0,0.06);}
+.chatbox { margin-top:12px; border:1px solid #eee; padding:8px; min-height:80px; max-height:240px; overflow:auto;}
+.user-msg { text-align:right; margin:6px 0; color:#111; }
+.assistant-msg { text-align:left; margin:6px 0; color:#073642; }
+.course { border-top:1px dashed #ddd; padding:8px 0; }
+.course-actions button { margin-right:8px; }
+.course-form input, .course-form textarea { display:block; width:100%; margin-bottom:8px; padding:8px; }
