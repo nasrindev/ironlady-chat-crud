@@ -1,12 +1,16 @@
-# Node modules
-backend/node_modules/
-frontend/node_modules/
+# dependencies
+node_modules/
 
-# Environment variables
+# environment variables
+.env
 backend/.env
+frontend/.env
 
-# SQLite database (optional)
-backend/data.sqlite
+# build output
+dist/
+build/
 
-# Logs
-*.log
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
